@@ -1,5 +1,5 @@
 {
-  "version": "4.15.0",
+  "version": "4.16.0",
   "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/main/Nacre-Setup.exe",
-  "notes": "Bluetooth toujours visible, verset du jour, rappel de messe du dimanche, dock plus vif, mises à jour automatiques."
+  "notes": "La barre du haut reste visible en plein écran (jeu, vidéo) pour pouvoir fermer les applis ; plus de bande floue. Bluetooth toujours visible."
 }
