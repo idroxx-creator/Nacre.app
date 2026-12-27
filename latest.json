@@ -1,7 +1,7 @@
 {
-  "version": "4.23.0",
-  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/56a27822b1d367475aba1c3b0641dfa1863b7b8ccdf35695f90fe69e694555a9/Nacre-Setup.exe",
-  "size": 82372536,
-  "sha256": "88d3d8fc3fc4800a5a27155d5fedba7dad6e8825d20723c19f33f86307e90ef6",
-  "notes": "Un fond d'écran qui suit la musique, et le bureau de la semaine."
+  "version": "4.23.1",
+  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/35dd03f18451b57196903c5e00d21a166c95188ed6ff5420757f59818c55a518/Nacre-Setup.exe",
+  "size": 82402117,
+  "sha256": "1039b931019ad419b984c9c85aeff212efbe059767ffcb283748c85b128adc77",
+  "notes": "Le fond qui suit la musique ne cache plus les widgets ni les icônes, et devient la pochette très floue. Le widget IA envoie bien avec Entrée et a une nouvelle interface."
 }
