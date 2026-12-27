@@ -1,7 +1,7 @@
 {
-  "version": "4.25.1",
-  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/5545abd0b7b61ed742f0c4f47b4d14f4043ced0e84b61a1c1f338291e9ad6995/Nacre-Setup.exe",
-  "size": 82909156,
-  "sha256": "45185a253d01e62688ece9abfaa09cce7efbf0babfea8a3fd96ed6195052c69e",
-  "notes": "Le menu du clic droit s'ouvre maintenant sur l'écran où vous cliquez. Les widgets du deuxième écran y restent quand on les agrandit ou qu'on les range."
+  "version": "4.25.2",
+  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/b8446a8b73f64c4062b5e8854b5c80b6a8e7218b4f6e10822f9dd46960efad44/Nacre-Setup.exe",
+  "size": 82953533,
+  "sha256": "b5a6e168e4c0be6a9873096d51ec9d9cdbb87d8ba145c4d6cafcda5991b588a4",
+  "notes": "Le menu du clic droit de Nacre s'ouvre aussi sur le deuxième écran. Les widgets Image et Carrousel s'étirent librement : tirez le bord droit, le bas ou le coin, à la largeur et à la hauteur que vous voulez."
 }
