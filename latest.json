@@ -1,7 +1,7 @@
 {
-  "version": "4.21.0",
-  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/8c3d8f130df89fa37c161f16382f62c7a0ac0bc5889e645b65dd80689d4ded0a/Nacre-Setup.exe",
-  "size": 82323970,
-  "sha256": "ee62d44cf9c27e80f08b3cd9e2c8fa73fe35dfdaae0a0aea6a2e07c57cd384fc",
-  "notes": "Communauté : les photos et les GIF de vos widgets sont partagés avec votre bureau, et vous choisissez lesquels. Un bureau retiré disparaît tout de suite. En jeu, plus rien ne passe devant la partie : ni le dock, ni les widgets, ni l'île."
+  "version": "4.21.1",
+  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/286c1153ee118063bf0fbf658fcb09b1446817b6ea1cc020359ce2d53c669c7d/Nacre-Setup.exe",
+  "size": 82306469,
+  "sha256": "5b39a1effb390ab9f1d61dbaf7ae5ec5c7e922681c837f2eb0598eec8b209c3f",
+  "notes": "Les bureaux de la Communauté reprennent tout le dock : couleur, taille, survol, marge et effets."
 }
