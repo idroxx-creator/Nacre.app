@@ -1,7 +1,7 @@
 {
-  "version": "4.17.0",
-  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/main/Nacre-Setup.exe",
-  "size": 81435803,
-  "sha256": "bebd7063220acb31aff84510c19818daa6c068e67b9038ba6265217385f5bf32",
-  "notes": "Écran de verrouillage, historique de copies avec Windows + V, et bien moins de mémoire. Corrigé : notifications en double, musique lente à réagir, volume, paroles figées."
+  "version": "4.19.1",
+  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/419e4b80ba607b17708cb2dad331442a9fcbd119c672084189a9a3f60c1c5d5c/Nacre-Setup.exe",
+  "size": 81467695,
+  "sha256": "dc131aa58df04de61114c986e35a6f7fcde2089bf418478824a158e09188345d",
+  "notes": "Les mises à jour s'installent toutes seules, avec un petit carré de 0 à 100 %. Avis avec photo du bureau en un clic, compte Nacre, et nouveau site : nacreapp.fr."
 }
