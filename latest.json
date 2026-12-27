@@ -1,7 +1,7 @@
 {
-  "version": "4.25.0",
-  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/0ee491aa0432b0989905bed13466106d7294e177ab5093f2bd149ff2eecd77cf/Nacre-Setup.exe",
-  "size": 82921563,
-  "sha256": "49448449977ff229e8ec956a3fd1957f2cd30186c31e90c6d93093f9308b0944",
-  "notes": "Nouveau verre liquide partout. Tous les widgets se personnalisent : police, couleurs, fond, flou, arrondi. Nouveaux widgets Grande heure, Image et Carrousel."
+  "version": "4.25.1",
+  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/5545abd0b7b61ed742f0c4f47b4d14f4043ced0e84b61a1c1f338291e9ad6995/Nacre-Setup.exe",
+  "size": 82909156,
+  "sha256": "45185a253d01e62688ece9abfaa09cce7efbf0babfea8a3fd96ed6195052c69e",
+  "notes": "Le menu du clic droit s'ouvre maintenant sur l'écran où vous cliquez. Les widgets du deuxième écran y restent quand on les agrandit ou qu'on les range."
 }
