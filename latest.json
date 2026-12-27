@@ -1,7 +1,7 @@
 {
-  "version": "4.20.0",
-  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/189323d64cb77b97e48abd40e879c12ce84bc933723a55d06ce20232ff90dee9/Nacre-Setup.exe",
-  "size": 81761617,
-  "sha256": "facc0b2d7cd5e417ecb5cfc5cc9df805153b2355716fa8e6b0f31df51169ea1a",
-  "notes": "Communauté : mets le bureau de quelqu'un en un clic, partage le tien, et reviens au tien quand tu veux. Ajout d'un widget en un clic."
+  "version": "4.21.0",
+  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/8c3d8f130df89fa37c161f16382f62c7a0ac0bc5889e645b65dd80689d4ded0a/Nacre-Setup.exe",
+  "size": 82323970,
+  "sha256": "ee62d44cf9c27e80f08b3cd9e2c8fa73fe35dfdaae0a0aea6a2e07c57cd384fc",
+  "notes": "Communauté : les photos et les GIF de vos widgets sont partagés avec votre bureau, et vous choisissez lesquels. Un bureau retiré disparaît tout de suite. En jeu, plus rien ne passe devant la partie : ni le dock, ni les widgets, ni l'île."
 }
