@@ -1,7 +1,7 @@
 {
-  "version": "4.24.0",
-  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/98b242d1d2461ba724baf60e085f777549b766dd0e1c31da2d2bd7f29463c1c3/Nacre-Setup.exe",
-  "size": 82389526,
-  "sha256": "37b5a54851ef9bcd147de4f0c52ae03a60766d48729fe9f86404e7f7ce904ad1",
-  "notes": "Un compte est maintenant nécessaire pour utiliser Nacre. Le fond qui suit la musique montre la pochette avec un léger flou."
+  "version": "4.25.0",
+  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/0ee491aa0432b0989905bed13466106d7294e177ab5093f2bd149ff2eecd77cf/Nacre-Setup.exe",
+  "size": 82921563,
+  "sha256": "49448449977ff229e8ec956a3fd1957f2cd30186c31e90c6d93093f9308b0944",
+  "notes": "Nouveau verre liquide partout. Tous les widgets se personnalisent : police, couleurs, fond, flou, arrondi. Nouveaux widgets Grande heure, Image et Carrousel."
 }
