@@ -1,7 +1,7 @@
 {
-  "version": "4.19.1",
-  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/419e4b80ba607b17708cb2dad331442a9fcbd119c672084189a9a3f60c1c5d5c/Nacre-Setup.exe",
-  "size": 81467695,
-  "sha256": "dc131aa58df04de61114c986e35a6f7fcde2089bf418478824a158e09188345d",
-  "notes": "Les mises à jour s'installent toutes seules, avec un petit carré de 0 à 100 %. Avis avec photo du bureau en un clic, compte Nacre, et nouveau site : nacreapp.fr."
+  "version": "4.20.0",
+  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/189323d64cb77b97e48abd40e879c12ce84bc933723a55d06ce20232ff90dee9/Nacre-Setup.exe",
+  "size": 81761617,
+  "sha256": "facc0b2d7cd5e417ecb5cfc5cc9df805153b2355716fa8e6b0f31df51169ea1a",
+  "notes": "Communauté : mets le bureau de quelqu'un en un clic, partage le tien, et reviens au tien quand tu veux. Ajout d'un widget en un clic."
 }
