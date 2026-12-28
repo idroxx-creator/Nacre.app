@@ -1,7 +1,12 @@
 {
-  "version": "4.25.3",
-  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/abb330679706e02279ed7bfa55c997e620b1e45175a75bf5a0a189a5d5a569ec/Nacre-Setup.exe",
-  "size": 82965661,
-  "sha256": "1c6379f37b20d7cb7ee2047360639b840041dea700ed7ee47e4a9caac8df0da3",
-  "notes": "Pendant la modification du bureau (Ctrl+Alt+W), la fenêtre des Réglages s'ouvre maintenant devant les widgets. Ils reviennent devant dès que vous la fermez."
+  "version": "4.25.5",
+  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/d1690d03bc74221e4713b19158c52b5349caeaa047fac18fbeeb96c5ab115229/Nacre-Maj.exe",
+  "size": 745970,
+  "sha256": "c67012224c56aa4473a2f0202f1f4839a7afc862b61dc27a10ec22c7a49fe05f",
+  "complet": {
+    "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/f0e9d25af0b4934acbd9d44aa46773e557872c3d3d9f86398d4272bb54f1231a/Nacre-Setup.exe",
+    "size": 83213958,
+    "sha256": "a0f9f185283b65a5ef0af25c07ada9c45c1134525fe70dd8e99a348186ba4f5d"
+  },
+  "notes": "La mise à jour automatique arrive maintenant chez tout le monde, même avec une connexion lente ou coupée. Les logos de la page Connexions s'affichent toujours. Le Dock se range aussi quand deux fenêtres sont collées côte à côte. Glissez un widget sur l'île pour le supprimer. « Ajouter un widget » est au clic droit sur le bureau. Les animations du Dock peuvent être désactivées."
 }
