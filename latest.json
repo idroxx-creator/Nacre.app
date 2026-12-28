@@ -1,12 +1,12 @@
 {
-  "version": "4.26.0",
-  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/695854fb941ae9fe1923052d8e2de57d70174578a2a7a835754f29c491e3769b/Nacre-Maj.exe",
-  "size": 745618,
-  "sha256": "33e5c1be793f076fd23eaef060154459a191f107136e3ece83efb0e1653b797f",
+  "version": "4.27.0",
+  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/ca6ea3d30cb6c3c5e7630bf9cf66f7e8713c7d6e15fa2476ab4f78446262fd0f/Nacre-Maj.exe",
+  "size": 746050,
+  "sha256": "5d0397277448da04ed8062354eeca6b057d7c2754f334cdc885c352571fbd292",
   "complet": {
-    "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/6e679049017cfbfcb57a4dab759678ed75c8f2b9b1847f5dd70f0a13c502e23f/Nacre-Setup.exe",
-    "size": 83254108,
-    "sha256": "3f124524f77ace1ebd5e67a1b6d82de9e673caf713c3f294513e34a03f08b093"
+    "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/38965bd20df3e46d7f346f5d31d220f75384c920c89fa612bc46dc04b7be99d9/Nacre-Setup.exe",
+    "size": 83264989,
+    "sha256": "ed7e8f4eb797c4c8a077874d54c176c6b138423828abf088d1b85374a7dd8fa9"
   },
-  "notes": "Nacre s'adapte à tous les écrans : grand, incurvé, vertical, petit ou à fort zoom. L'île reste au milieu et les widgets gardent leur place, même quand on branche ou débranche un écran. Les bureaux de la Communauté se posent proprement sur votre écran. Avec plusieurs écrans, choisissez celui à partager, ou partagez-les tous avec une image de chacun."
+  "notes": "Connexion Shopify réparée et expliquée, mise à jour au milieu de l'écran, Nacre beaucoup plus léger, corrections pour tous les PC."
 }
