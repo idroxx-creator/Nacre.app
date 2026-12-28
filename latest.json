@@ -1,12 +1,12 @@
 {
-  "version": "4.27.1",
-  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/4fc27e13c93aa4fae6faa7ff1025b9c7f5378af53f82b05e09d88d2a77068e7c/Nacre-Maj.exe",
-  "size": 746047,
-  "sha256": "c9635ec8becb99ddf9a1795b0439d4c148682792d173bc42e52a04f0f227eda0",
+  "version": "4.28.0",
+  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/8d99c7612364c17a7b5a2e218caacfb260bbab31a342f07de2b45fca7d4c9f50/Nacre-Maj.exe",
+  "size": 773224,
+  "sha256": "a1688a49f363face0d4b925cb387e0a29807cdda07c40a0a17568596969f9616",
   "complet": {
-    "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/8b8e9cbb3b6a35292ef9f32ec05e471236c807dd4acf90bfc506e02fa0a8ccc7/Nacre-Setup.exe",
-    "size": 83321118,
-    "sha256": "58553c254b3b33f66b2fb5c97e5da035514935b76a2aa9c715504a1732c6d052"
+    "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/4f3a0e935a8fb27530db66f7a8e601e36ad52107b9c578735699a61326c89283/Nacre-Setup.exe",
+    "size": 83395925,
+    "sha256": "fa9731fc1820d0ba298b95e8a5092a7f39f090e21b476b8bb6b36e449528387b"
   },
-  "notes": "Copier le lien d'un bureau en un clic, connexion Shopify réparée, Nacre beaucoup plus léger quand une appli est ouverte."
+  "notes": "Nouveau : une visite guidée en lumière montre le Dock, l'île et les widgets aux nouveaux. À revoir dans le menu Aide."
 }
