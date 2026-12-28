@@ -1,12 +1,12 @@
 {
-  "version": "4.27.0",
-  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/ca6ea3d30cb6c3c5e7630bf9cf66f7e8713c7d6e15fa2476ab4f78446262fd0f/Nacre-Maj.exe",
-  "size": 746050,
-  "sha256": "5d0397277448da04ed8062354eeca6b057d7c2754f334cdc885c352571fbd292",
+  "version": "4.27.1",
+  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/4fc27e13c93aa4fae6faa7ff1025b9c7f5378af53f82b05e09d88d2a77068e7c/Nacre-Maj.exe",
+  "size": 746047,
+  "sha256": "c9635ec8becb99ddf9a1795b0439d4c148682792d173bc42e52a04f0f227eda0",
   "complet": {
-    "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/38965bd20df3e46d7f346f5d31d220f75384c920c89fa612bc46dc04b7be99d9/Nacre-Setup.exe",
-    "size": 83264989,
-    "sha256": "ed7e8f4eb797c4c8a077874d54c176c6b138423828abf088d1b85374a7dd8fa9"
+    "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/8b8e9cbb3b6a35292ef9f32ec05e471236c807dd4acf90bfc506e02fa0a8ccc7/Nacre-Setup.exe",
+    "size": 83321118,
+    "sha256": "58553c254b3b33f66b2fb5c97e5da035514935b76a2aa9c715504a1732c6d052"
   },
-  "notes": "Connexion Shopify réparée et expliquée, mise à jour au milieu de l'écran, Nacre beaucoup plus léger, corrections pour tous les PC."
+  "notes": "Copier le lien d'un bureau en un clic, connexion Shopify réparée, Nacre beaucoup plus léger quand une appli est ouverte."
 }
