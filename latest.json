@@ -1,12 +1,12 @@
 {
-  "version": "4.25.5",
-  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/d1690d03bc74221e4713b19158c52b5349caeaa047fac18fbeeb96c5ab115229/Nacre-Maj.exe",
-  "size": 745970,
-  "sha256": "c67012224c56aa4473a2f0202f1f4839a7afc862b61dc27a10ec22c7a49fe05f",
+  "version": "4.26.0",
+  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/695854fb941ae9fe1923052d8e2de57d70174578a2a7a835754f29c491e3769b/Nacre-Maj.exe",
+  "size": 745618,
+  "sha256": "33e5c1be793f076fd23eaef060154459a191f107136e3ece83efb0e1653b797f",
   "complet": {
-    "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/f0e9d25af0b4934acbd9d44aa46773e557872c3d3d9f86398d4272bb54f1231a/Nacre-Setup.exe",
-    "size": 83213958,
-    "sha256": "a0f9f185283b65a5ef0af25c07ada9c45c1134525fe70dd8e99a348186ba4f5d"
+    "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/6e679049017cfbfcb57a4dab759678ed75c8f2b9b1847f5dd70f0a13c502e23f/Nacre-Setup.exe",
+    "size": 83254108,
+    "sha256": "3f124524f77ace1ebd5e67a1b6d82de9e673caf713c3f294513e34a03f08b093"
   },
-  "notes": "La mise à jour automatique arrive maintenant chez tout le monde, même avec une connexion lente ou coupée. Les logos de la page Connexions s'affichent toujours. Le Dock se range aussi quand deux fenêtres sont collées côte à côte. Glissez un widget sur l'île pour le supprimer. « Ajouter un widget » est au clic droit sur le bureau. Les animations du Dock peuvent être désactivées."
+  "notes": "Nacre s'adapte à tous les écrans : grand, incurvé, vertical, petit ou à fort zoom. L'île reste au milieu et les widgets gardent leur place, même quand on branche ou débranche un écran. Les bureaux de la Communauté se posent proprement sur votre écran. Avec plusieurs écrans, choisissez celui à partager, ou partagez-les tous avec une image de chacun."
 }
