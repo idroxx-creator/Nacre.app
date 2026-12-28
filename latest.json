@@ -1,7 +1,7 @@
 {
-  "version": "4.25.2",
-  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/b8446a8b73f64c4062b5e8854b5c80b6a8e7218b4f6e10822f9dd46960efad44/Nacre-Setup.exe",
-  "size": 82953533,
-  "sha256": "b5a6e168e4c0be6a9873096d51ec9d9cdbb87d8ba145c4d6cafcda5991b588a4",
-  "notes": "Le menu du clic droit de Nacre s'ouvre aussi sur le deuxième écran. Les widgets Image et Carrousel s'étirent librement : tirez le bord droit, le bas ou le coin, à la largeur et à la hauteur que vous voulez."
+  "version": "4.25.3",
+  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/abb330679706e02279ed7bfa55c997e620b1e45175a75bf5a0a189a5d5a569ec/Nacre-Setup.exe",
+  "size": 82965661,
+  "sha256": "1c6379f37b20d7cb7ee2047360639b840041dea700ed7ee47e4a9caac8df0da3",
+  "notes": "Pendant la modification du bureau (Ctrl+Alt+W), la fenêtre des Réglages s'ouvre maintenant devant les widgets. Ils reviennent devant dès que vous la fermez."
 }
