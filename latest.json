@@ -1,12 +1,12 @@
 {
-  "version": "4.28.1",
-  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/57be221a12aa0f7da4da00dd2f1779b7fd32de4141c5ea46e12f52c028ee87ee/Nacre-Maj.exe",
-  "size": 773248,
-  "sha256": "225446240ca6a7af349ed45c11f4b3f8e4568ec40c1190d1dbed001b8d293cdb",
+  "version": "4.29.0",
+  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/a22c1d17328d1f6509eaa25f44ec77e49b167d8df723df3c4693ce757b9d954e/Nacre-Maj.exe",
+  "size": 773007,
+  "sha256": "95a9a8ca0e6568b71d2a6604904e37fbdcfe2a08621aad24cb626280f51bad63",
   "complet": {
-    "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/668ab4764a17aefe3edb27afe13c962969825de807a157288cec29ef54627179/Nacre-Setup.exe",
-    "size": 83431074,
-    "sha256": "d8098bc90ada5256f378940afad5605bcee2d7c2a91b81de4632beba50182271"
+    "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/0ea5c9d45e1a580221293f5085c92d1907e394cdc3841a85331e942ed97e348c/Nacre-Setup.exe",
+    "size": 83463938,
+    "sha256": "82b4b760082381cce4d7ff2a6501ff54874b1bf32724b2842319757a22cbf1a1"
   },
-  "notes": "La recherche trouve toutes vos applis et vos jeux, même avec une faute de frappe, et le Dock les ouvre à chaque clic."
+  "notes": "Raccourcis clavier : choisissez vos touches dans les Réglages"
 }
