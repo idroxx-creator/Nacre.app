@@ -1,12 +1,12 @@
 {
-  "version": "4.28.0",
-  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/8d99c7612364c17a7b5a2e218caacfb260bbab31a342f07de2b45fca7d4c9f50/Nacre-Maj.exe",
-  "size": 773224,
-  "sha256": "a1688a49f363face0d4b925cb387e0a29807cdda07c40a0a17568596969f9616",
+  "version": "4.28.1",
+  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/57be221a12aa0f7da4da00dd2f1779b7fd32de4141c5ea46e12f52c028ee87ee/Nacre-Maj.exe",
+  "size": 773248,
+  "sha256": "225446240ca6a7af349ed45c11f4b3f8e4568ec40c1190d1dbed001b8d293cdb",
   "complet": {
-    "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/4f3a0e935a8fb27530db66f7a8e601e36ad52107b9c578735699a61326c89283/Nacre-Setup.exe",
-    "size": 83395925,
-    "sha256": "fa9731fc1820d0ba298b95e8a5092a7f39f090e21b476b8bb6b36e449528387b"
+    "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/668ab4764a17aefe3edb27afe13c962969825de807a157288cec29ef54627179/Nacre-Setup.exe",
+    "size": 83431074,
+    "sha256": "d8098bc90ada5256f378940afad5605bcee2d7c2a91b81de4632beba50182271"
   },
-  "notes": "Nouveau : une visite guidée en lumière montre le Dock, l'île et les widgets aux nouveaux. À revoir dans le menu Aide."
+  "notes": "La recherche trouve toutes vos applis et vos jeux, même avec une faute de frappe, et le Dock les ouvre à chaque clic."
 }
