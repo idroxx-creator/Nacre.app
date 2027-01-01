@@ -1,12 +1,12 @@
 {
-  "version": "4.29.0",
-  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/a22c1d17328d1f6509eaa25f44ec77e49b167d8df723df3c4693ce757b9d954e/Nacre-Maj.exe",
-  "size": 773007,
-  "sha256": "95a9a8ca0e6568b71d2a6604904e37fbdcfe2a08621aad24cb626280f51bad63",
+  "version": "4.29.1",
+  "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/7dc2f14b02f9da7b818a4d8f35360b630f99da28b2c559a6237f98b9984bad97/Nacre-Maj.exe",
+  "size": 773252,
+  "sha256": "053f28ee4abfaffa4cc1dff8606b9604c205f82e189c860b3946020d8a78bf2d",
   "complet": {
-    "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/0ea5c9d45e1a580221293f5085c92d1907e394cdc3841a85331e942ed97e348c/Nacre-Setup.exe",
-    "size": 83463938,
-    "sha256": "82b4b760082381cce4d7ff2a6501ff54874b1bf32724b2842319757a22cbf1a1"
+    "url": "https://raw.githubusercontent.com/idroxx-creator/Nacre.app/ce9b960be0709c78ce531295ff4ae2a3d11caa523d54794da050a325e95f1cf1/Nacre-Setup.exe",
+    "size": 83472311,
+    "sha256": "7cfe3688f20b35d9073b7beda1d65aefb06846453ac58a0a26f0991721952af6"
   },
-  "notes": "Raccourcis clavier : choisissez vos touches dans les Réglages"
+  "notes": "Raccourcis clavier : toutes les touches peuvent servir, même seules"
 }
